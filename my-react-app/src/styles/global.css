@@ -1,0 +1,110 @@
+/* Universal Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main Website Styling */
+body {
+  background-color: #f4fbf7;
+  color: #315e58;
+  line-height: 1.6;
+}
+
+/* Main Content Container */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+/* Headings */
+h1,
+h2,
+h3 {
+  color: #003366;
+  margin-bottom: 1rem;
+}
+
+/* Paragraphs */
+p {
+  margin-bottom: 0.8rem;
+}
+
+/* Project Grid - Mobile First */
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+/* Project Card Styling */
+.project-grid > div {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-grid > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(112, 201, 176, 0.2);
+}
+
+/* General Button Styling */
+button {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* Form Elements */
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Tablet and Desktop Layout */
+@media (min-width: 768px) {
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .container {
+    padding: 2rem;
+  }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+  .container {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Small Mobile Screens */
+@media (max-width: 400px) {
+  .container {
+    padding: 0.75rem;
+  }
+
+  button {
+    max-width: 100%;
+  }
+}
