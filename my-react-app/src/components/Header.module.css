@@ -1,3 +1,4 @@
+
 /* Main Navigation Bar */
 .navbar {
   display: flex;
@@ -43,6 +44,23 @@
 
 .navigation a:hover {
   color: #a8e6cf;
+}
+
+/* Theme Toggle Button */
+.themeButton {
+  padding: 8px 14px;
+  background: transparent;
+  color: white;
+  border: 1px solid #f2a900;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.themeButton:hover {
+  background: #f2a900;
+  color: #003366;
 }
 
 /* Mobile Navigation */

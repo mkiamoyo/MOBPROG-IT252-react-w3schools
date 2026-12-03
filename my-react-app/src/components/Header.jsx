@@ -1,83 +1,33 @@
+
 import React from 'react';
+import { Link } from 'react-router-dom';
+import styles from './Header.module.css';
 
-const Header = () => {
+const Header = ({ darkMode, onToggleTheme }) => {
     return (
-        <>
-            <style>{`
-                /* Main Navigation Bar */
-                .navbar {
-                    display: flex;
-                    justify-content: space-between;
-                    align-items: center;
-                    padding: 1rem 2rem;
-                    background: linear-gradient(
-                        120deg,
-                        #003366,
-                        #315e75
-                    );
-                    color: white;
-                    border-bottom: 3px solid #f2a900;
-                }
+        <header className={styles.navbar}>
 
-                /* Portfolio Logo */
-                .logo {
-                    color: #ffffff;
-                    font-size: 1.4rem;
-                    font-weight: bold;
-                    text-decoration: none;
-                    letter-spacing: 0.5px;
-                }
+            {/* Portfolio Logo */}
+            <Link to="/" className={styles.logo}>
+                Mari <span>Portfolio</span>
+            </Link>
 
-                .logo span {
-                    color: #f2a900;
-                }
+            {/* Navigation Links */}
+            <nav className={styles.navigation}>
+                <Link to="/">Projects</Link>
 
-                /* Navigation Links */
-                .navigation {
-                    display: flex;
-                    align-items: center;
-                    gap: 1.5rem;
-                }
+                <Link to="/contact">Contact</Link>
 
-                .navigation a {
-                    color: #ffffff;
-                    text-decoration: none;
-                    transition: color 0.3s ease;
-                }
+                {/* Dark / Light Mode */}
+                <button
+                    className={styles.themeButton}
+                    onClick={onToggleTheme}
+                >
+                    {darkMode ? '☀️ Light' : '🌙 Dark'}
+                </button>
+            </nav>
 
-                .navigation a:hover {
-                    color: #a8e6cf;
-                }
-
-                /* Mobile Navigation */
-                @media (max-width: 600px) {
-                    .navbar {
-                        flex-direction: column;
-                        gap: 0.8rem;
-                        padding: 1rem;
-                    }
-
-                    .navigation {
-                        flex-wrap: wrap;
-                        justify-content: center;
-                        gap: 1rem;
-                    }
-                }
-            `}</style>
-
-            <header className="navbar">
-                <a href="#home" className="logo">
-                    My<span>Portfolio</span>
-                </a>
-
-                <nav className="navigation">
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#projects">Projects</a>
-                    <a href="#contact">Contact</a>
-                </nav>
-            </header>
-        </>
+        </header>
     );
 };
 
