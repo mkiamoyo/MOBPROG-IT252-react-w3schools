@@ -9,7 +9,7 @@ const Header = ({ darkMode, onToggleTheme }) => {
 
             {/* Portfolio Logo */}
             <Link to="/" className={styles.logo}>
-                Mari <span>Portfolio</span>
+                MKI <span>Portfolio</span>
             </Link>
 
             {/* Navigation Links */}

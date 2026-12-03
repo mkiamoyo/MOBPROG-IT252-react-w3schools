@@ -137,7 +137,7 @@ const PortfolioContent = () => {
           </p>
 
           <h1 style={{ color: state.darkMode ? '#a8e6cf' : '#003366' }}>
-            Hello, I'm Mari Krisha Iana! ✨
+            Hello, I'm Mari Krisha Iana!
           </h1>
 
           <p>
