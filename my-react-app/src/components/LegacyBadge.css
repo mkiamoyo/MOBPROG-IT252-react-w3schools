@@ -1,0 +1,169 @@
+/* Main wrapper of the Aurora badge */
+.aurora-badge-wrapper {
+  width: 100%;
+  max-width: 650px;
+  margin: 40px auto;
+}
+
+/* Main badge card with a soft Northern Lights gradient */
+.aurora-badge {
+  position: relative;
+  overflow: hidden;
+  padding: 32px;
+  border: 1px solid rgba(112, 201, 176, 0.3);
+  border-radius: 24px;
+  background: linear-gradient(
+    135deg,
+    #f0fcf6 0%,
+    #e6f8f6 45%,
+    #f1edfc 100%
+  );
+  box-shadow: 0 15px 40px rgba(83, 145, 128, 0.12);
+}
+
+/* Decorative blurred aurora glow */
+.aurora-badge__glow {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  top: -110px;
+  right: -60px;
+  border-radius: 50%;
+  background: #a8e6cf;
+  filter: blur(65px);
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* Layout for the badge header and footer */
+.aurora-badge__top,
+.aurora-badge__footer {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Small uppercase badge label */
+.aurora-badge__label {
+  color: #539d89;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* Decorative star */
+.aurora-badge__star {
+  color: #9b83c9;
+  font-size: 26px;
+}
+
+/* Layout for the badge icon and text */
+.aurora-badge__body {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin: 35px 0;
+}
+
+/* Gradient background for the badge icon */
+.aurora-badge__icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 75px;
+  height: 75px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #a8e6cf, #8bd3e6);
+  color: white;
+  font-size: 38px;
+  box-shadow: 0 8px 20px rgba(112, 201, 176, 0.25);
+}
+
+/* Badge heading */
+.aurora-badge__text h3 {
+  margin: 0 0 10px;
+  color: #315e58;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 500;
+}
+
+/* Badge description */
+.aurora-badge__text p {
+  margin: 0;
+  color: #718d86;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Footer divider and text styling */
+.aurora-badge__footer {
+  padding-top: 20px;
+  border-top: 1px solid rgba(83, 145, 128, 0.2);
+  color: #829b95;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+/* Decorative footer stars */
+.aurora-badge__sparkle {
+  color: #9b83c9;
+  font-size: 16px;
+}
+
+/* Button for hiding and showing the badge */
+.aurora-badge__toggle {
+  display: block;
+  margin: 18px auto 0;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 50px;
+  background: #70c9b0;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect for the toggle button */
+.aurora-badge__toggle:hover {
+  background: #539d89;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(83, 145, 128, 0.2);
+}
+
+/* Message shown when the badge is hidden */
+.aurora-badge__hidden {
+  padding: 25px;
+  text-align: center;
+  color: #718d86;
+}
+
+/* Responsive styling for mobile devices */
+@media (max-width: 576px) {
+  .aurora-badge {
+    padding: 22px;
+  }
+
+  .aurora-badge__body {
+    gap: 14px;
+  }
+
+  .aurora-badge__icon {
+    width: 55px;
+    height: 55px;
+    font-size: 28px;
+  }
+
+  .aurora-badge__text h3 {
+    font-size: 20px;
+  }
+
+  .aurora-badge__footer {
+    gap: 10px;
+    font-size: 9px;
+  }
+}
