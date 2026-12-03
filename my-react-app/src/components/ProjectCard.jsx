@@ -1,6 +1,6 @@
 import React from 'react';
 
-// ProjectCard receives information from its parent through props
+// Destructure props received from the parent component
 const ProjectCard = ({
   title,
   course,
@@ -9,17 +9,16 @@ const ProjectCard = ({
   onSelect
 }) => {
 
-  // CSS-in-JS: styling is stored in a JavaScript object
+  // CSS-in-JS Object
   const cardStyle = {
     border: '1px solid #d9eee7',
     borderRadius: '16px',
-    padding: '1.5rem',
+    padding: '1.2rem',
     backgroundColor: isCompleted ? '#ffffff' : '#f0fcf6',
-    boxShadow: '0 4px 15px rgba(83, 145, 128, 0.12)',
-    transition: '0.3s ease'
+    boxShadow: '0 4px 15px rgba(83,145,128,0.12)'
   };
 
-  // Conditional rendering using an if statement
+  // JSX If Statement using a variable
   let statusBadge;
 
   if (isCompleted) {
@@ -37,48 +36,33 @@ const ProjectCard = ({
   }
 
   return (
-    // Main project card container
     <div style={cardStyle}>
 
-      {/* JSX expression displays the project title */}
-      <h3 style={{ color: '#003366' }}>
-        {title}
-      </h3>
+      {/* JSX Expression displays project title */}
+      <h3 style={{ color: '#003366' }}>{title}</h3>
 
-      {/* Displays the subject or course */}
-      <p>
-        <small>Subject: {course}</small>
-      </p>
+      {/* Displays course information */}
+      <p><small>Subject: {course}</small></p>
 
       {/* Displays the technology stack */}
-      <p style={{ color: '#54766d' }}>
-        Tech: {techStack.join(', ')}
-      </p>
+      <p>Tech: {techStack.join(', ')}</p>
 
-      {/* Displays the project status */}
-      <div style={{ margin: '15px 0' }}>
+      {/* Displays project status */}
+      <div style={{ margin: '10px 0' }}>
         {statusBadge}
       </div>
 
-      {/* React event: calls onSelect when clicked */}
+      {/* React Event handles button click */}
       <button
         type="button"
         onClick={() => onSelect(title)}
-        style={{
-          background: 'linear-gradient(135deg, #70c9b0, #8bd3e6)',
-          color: '#ffffff',
-          border: 'none',
-          borderRadius: '50px',
-          padding: '10px 20px',
-          cursor: 'pointer'
-        }}
       >
-        View Details ✦
+        View Details
       </button>
 
     </div>
   );
 };
 
-// Export ProjectCard for use in App.jsx
+// Export component for reuse
 export default ProjectCard;
