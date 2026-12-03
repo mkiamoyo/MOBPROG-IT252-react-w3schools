@@ -1,0 +1,91 @@
+/* 1. APC Official Theme Colors */
+// APC signature colors required by the professor
+$apc-blue: #003366;
+$apc-gold: #f2a900;
+
+
+/* 2. Northern Lights Color Palette */
+// Soft aurora-inspired colors
+$aurora-mint: #a8e6cf;
+$aurora-green: #70c9b0;
+$aurora-blue: #8bd3e6;
+$aurora-lavender: #c8b6e2;
+$aurora-white: #f3fbf8;
+
+// Background colors
+$background-color: #f3fbf8;
+$surface-color: #ffffff;
+$soft-background: #e8f7f2;
+
+// Text colors
+$text-color: #344b49;
+$heading-color: #003366;
+$muted-text-color: #829b95;
+
+/* 3. Aurora Gradients */
+$aurora-gradient: linear-gradient(
+  135deg,
+  #a8e6cf,
+  #8bd3e6,
+  #c8b6e2
+);
+
+$aurora-background: linear-gradient(
+  120deg,
+  #e1f7ed,
+  #e1f4f8,
+  #eee8fa
+);
+
+/* 4. Typography */
+$primary-font: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+$heading-font: 'Georgia', serif;
+
+// Font sizes
+$font-size-small: 0.875rem;
+$font-size-medium: 1rem;
+$font-size-large: 1.5rem;
+$font-size-heading: 2.5rem;
+
+// Font weights
+$font-light: 300;
+$font-regular: 400;
+$font-medium: 500;
+$font-bold: 700;
+
+/* 5. Spacing */
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 1.5rem;
+$spacing-lg: 2rem;
+$spacing-xl: 3rem;
+
+/* 6. Border Radius */
+$border-radius-sm: 8px;
+$border-radius-md: 16px;
+$border-radius-lg: 24px;
+$border-radius-full: 50px;
+
+/* 7. Borders and Shadows */
+$border-color: #d9eee7;
+$soft-shadow: 0 4px 20px rgba(83, 145, 128, 0.10);
+$card-shadow: 0 8px 30px rgba(83, 145, 128, 0.12);
+
+/* 8. Transitions */
+$transition-speed: 0.3s;
+$transition-smooth: all 0.3s ease-in-out;
+
+/* 9. Responsive Breakpoints */
+// Mobile breakpoint required by the professor
+$mobile-breakpoint: 768px;
+$tablet-breakpoint: 768px;
+$desktop-breakpoint: 1024px;
+
+/* 10. APC Banner Example */
+// Professor's required APC banner styling
+.apc-banner {
+  background-color: $apc-blue;
+  color: $apc-gold;
+  padding: 1rem;
+  text-align: center;
+}
