@@ -12,8 +12,7 @@ import React, {
 import {
   BrowserRouter as Router,
   Routes,
-  Route,
-  Link
+  Route
 } from 'react-router-dom';
 
 // Import Theme Context
@@ -21,9 +20,6 @@ import {
   ThemeProvider,
   ThemeContext
 } from './context/ThemeContext';
-
-// Import CSS Module
-import headerStyles from './components/Header.module.css';
 
 // Import React Components
 import Header from './components/Header';
@@ -126,27 +122,11 @@ const PortfolioContent = () => {
       {/* APC Student Badge */}
       <LegacyBadge />
 
-      {/* Navigation using CSS Modules and React Router */}
-      <nav className={headerStyles.navbar}>
-        <h2>Mari Krisha Iana C. Amoyo</h2>
-
-        <div>
-          <Link to="/" style={{ color: 'white', marginRight: '15px' }}>
-            Projects
-          </Link>
-
-          <Link to="/contact" style={{ color: 'white', marginRight: '15px' }}>
-            Contact
-          </Link>
-
-          {/* Theme toggle using Context API */}
-          <button
-            onClick={() => dispatch({ type: 'TOGGLE_THEME' })}
-          >
-            {state.darkMode ? '☀️ Light' : '🌙 Dark'}
-          </button>
-        </div>
-      </nav>
+      {/* Header Component */}
+      <Header
+        darkMode={state.darkMode}
+        onToggleTheme={() => dispatch({ type: 'TOGGLE_THEME' })}
+      />
 
       <main className="container">
 
@@ -157,7 +137,7 @@ const PortfolioContent = () => {
           </p>
 
           <h1 style={{ color: state.darkMode ? '#a8e6cf' : '#003366' }}>
-            Hello, I'm Mari Krisha! ✨
+            Hello, I'm Mari Krisha Iana! ✨
           </h1>
 
           <p>
@@ -229,11 +209,13 @@ const PortfolioContent = () => {
       />
 
       {/* Footer */}
-      <footer style={{
-        textAlign: 'center',
-        padding: '2rem',
-        color: '#70a99a'
-      }}>
+      <footer
+        style={{
+          textAlign: 'center',
+          padding: '2rem',
+          color: '#70a99a'
+        }}
+      >
         © 2026 Mari Krisha Iana C. Amoyo | Asia Pacific College
       </footer>
 
